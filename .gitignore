@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+env/
+venv/
+*.sqlite3
+
+# Django
+/static/
+media/
+
+# Node
+node_modules/
+build/
+dist/
+.env
+.DS_Store
+
+# VS Code
+.vscode/

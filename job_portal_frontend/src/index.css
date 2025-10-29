@@ -1,0 +1,99 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+:root {
+  --brand-indigo: #4f46e5;
+  --brand-emerald: #10b981;
+}
+
+/* ----------------- Custom Global Styles ----------------- */
+body {
+  @apply bg-gray-900 text-gray-100 font-sans min-h-screen;
+}
+
+a {
+  @apply text-blue-400 hover:text-blue-500 transition-colors;
+}
+
+button {
+  @apply bg-blue-600 text-white px-4 py-2 rounded hover:bg-blue-700 transition-all;
+}
+
+input, select, textarea {
+  @apply bg-gray-800 text-gray-100 border border-gray-700 rounded px-3 py-2 w-full focus:outline-none focus:ring-2 focus:ring-blue-500;
+}
+
+h1, h2, h3, h4 {
+  @apply font-bold text-gray-100;
+}
+
+p {
+  @apply text-gray-300;
+}
+
+/* ----------------- Header ----------------- */
+header {
+  @apply bg-gray-800 shadow-md p-4 flex justify-between items-center;
+}
+
+header nav a {
+  @apply mx-2 text-gray-200 hover:text-white font-medium;
+}
+
+/* ----------------- Cards ----------------- */
+.card {
+  @apply bg-gray-800 p-6 rounded-lg shadow-lg mb-4;
+}
+
+.card h3 {
+  @apply text-lg font-semibold mb-2;
+}
+
+.card p {
+  @apply text-gray-300;
+}
+
+.card button {
+  @apply mt-4 bg-blue-600 hover:bg-blue-700;
+}
+
+/* ----------------- Forms ----------------- */
+.form-container {
+  @apply bg-gray-800 p-8 rounded-lg shadow-lg max-w-md mx-auto mt-10;
+}
+
+.form-container h2 {
+  @apply text-2xl font-bold mb-6 text-center;
+}
+
+.form-container button {
+  @apply w-full mt-4;
+}
+
+/* ----------------- Buttons ----------------- */
+.btn-primary {
+  @apply bg-blue-600 hover:bg-blue-700 text-white font-semibold px-4 py-2 rounded transition-all;
+}
+
+.btn-secondary {
+  @apply bg-gray-700 hover:bg-gray-600 text-gray-100 font-semibold px-4 py-2 rounded transition-all;
+}
+
+/* ----------------- Job List ----------------- */
+.job-list {
+  @apply grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mt-6;
+}
+
+/* ----------------- Footer ----------------- */
+footer {
+  @apply bg-gray-800 text-gray-400 text-center py-4 mt-10;
+}
+
+/* ----------------- Responsive ----------------- */
+@media (max-width: 768px) {
+  .job-list {
+    @apply grid-cols-1;
+  }
+}
